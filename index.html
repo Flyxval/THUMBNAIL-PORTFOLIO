@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Professional YouTube Thumbnail Designer — High-converting thumbnails that get more clicks, higher CTR, and more views for content creators.">
 <meta name="keywords" content="YouTube thumbnail designer, thumbnail design, CTR optimization, YouTube graphics">
-<title>FLYX.VISUALS — YouTube Thumbnail Designer</title>
+<title>adamthumbs — YouTube Thumbnail Designer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- Google Fonts are loaded by JS only after cookie consent (GDPR: avoids sending IP to Google without consent) -->
@@ -15,13 +15,13 @@
    ============================================ */
 :root {
   --bg:        #FFFFFF;
-  --surface:   #F6F6F6;
+  --surface:   #EBF8FF;
   --card:      #FFFFFF;
   --card-hover:#F0F0F0;
-  --accent:    #FF0073;
-  --accent-2:  #FF3D8E;
-  --accent-3:  #CC005C;
-  --gold:      #FF0073;
+  --accent:    #0077C8;
+  --accent-2:  #0063AD;
+  --accent-3:  #004E86;
+  --gold:      #0077C8;
   --text:      #0A0A0A;
   --muted:     #5A5A5A;
   --subtle:    #767676;
@@ -86,7 +86,7 @@ body::after {
   transform: translateX(-50%);
   width: 70vw;
   height: 70vw;
-  background: radial-gradient(circle, rgba(255,0,115,0.06) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(0,180,245,0.06) 0%, transparent 70%);
   pointer-events: none;
   z-index: 0;
 }
@@ -120,7 +120,7 @@ nav.scrolled {
   letter-spacing: -1px;
   color: var(--text);
 }
-.nav-logo span { color: var(--accent); }
+.nav-logo span { color: #0A8FE0; }
 
 .nav-links {
   display: flex;
@@ -204,16 +204,16 @@ nav.scrolled {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse 80% 60% at 70% 50%, rgba(255,0,115,0.10) 0%, transparent 70%),
-              radial-gradient(ellipse 50% 80% at 20% 80%, rgba(255,0,115,0.06) 0%, transparent 60%);
+  background: radial-gradient(ellipse 80% 60% at 70% 50%, rgba(0,180,245,0.10) 0%, transparent 70%),
+              radial-gradient(ellipse 50% 80% at 20% 80%, rgba(0,180,245,0.06) 0%, transparent 60%);
 }
 
 .hero-grid-line {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(255,0,115,0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,0,115,0.04) 1px, transparent 1px);
+    linear-gradient(rgba(0,180,245,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,180,245,0.04) 1px, transparent 1px);
   background-size: 60px 60px;
 }
 
@@ -238,8 +238,8 @@ nav.scrolled {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: rgba(255,0,115,0.06);
-  border: 1px solid rgba(255,0,115,0.25);
+  background: rgba(0,180,245,0.06);
+  border: 1px solid rgba(0,180,245,0.25);
   color: var(--accent);
   font-size: 0.78rem;
   font-weight: 700;
@@ -282,7 +282,7 @@ nav.scrolled {
   font-style: italic;
   font-weight: 600;
   color: var(--accent);
-  text-shadow: 0 0 40px rgba(255,0,115,0.25);
+  text-shadow: 0 0 40px rgba(0,180,245,0.25);
 }
 
 .hero-sub {
@@ -1011,7 +1011,7 @@ footer {
 
 <!-- NAV -->
 <nav id="navbar">
-  <a href="#hero" class="nav-logo">FLYX<span>.</span>VISUALS</a>
+  <a href="#hero" class="nav-logo">adam<span>thumbs</span></a>
   <ul class="nav-links">
     <li><a href="#portfolio">Portfolio</a></li>
     <li><a href="#contact" class="nav-cta">Book a Call</a></li>
@@ -1153,17 +1153,17 @@ footer {
 <footer>
   <div class="footer-inner footer-inner-minimal">
     <div>
-      <div class="footer-logo">FLYX<span>.</span>VISUALS</div>
+      <div class="footer-logo">adam<span>thumbs</span></div>
       <div class="footer-socials">
-        <a href="https://instagram.com/flyx.visuals" target="_blank" class="footer-social" title="Instagram" aria-label="Instagram"><img src="data:image/png;base64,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" alt="Instagram" width="22" height="22"></a>
-        <a href="mailto:gfx.flyx@gmail.com" class="footer-social" title="Email" aria-label="Email"><img src="data:image/png;base64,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" alt="Email" width="22" height="22"></a>
+        <a href="https://instagram.com/adamthumbs" target="_blank" class="footer-social" title="Instagram" aria-label="Instagram"><img src="data:image/png;base64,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" alt="Instagram" width="22" height="22"></a>
+        <a href="mailto:flyx.visuals@gmail.com" class="footer-social" title="Email" aria-label="Email"><img src="data:image/png;base64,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" alt="Email" width="22" height="22"></a>
       </div>
     </div>
     <a href="#contact" class="btn-primary" data-i18n="nav.cta">Book a Call</a>
   </div>
 
   <div class="footer-bottom">
-    <p class="footer-copy" data-i18n="footer.copy">© 2025 FLYX.VISUALS — All rights reserved.</p>
+    <p class="footer-copy" data-i18n="footer.copy">© 2025 adamthumbs — All rights reserved.</p>
     <nav class="footer-legal" aria-label="Legal">
       <a href="#" onclick="openLegal('privacy');return false;" >Privacy Policy</a>
       <a href="#" onclick="openLegal('terms');return false;" >Terms &amp; Conditions</a>
@@ -1265,7 +1265,7 @@ const I18N = {
     "footer.navtitle": "Navigation",
     "footer.contacttitle": "Contact",
     "footer.orderthumb": "Book a Call",
-    "footer.copy": "© 2025 FLYX.VISUALS — All rights reserved.",
+    "footer.copy": "© 2025 adamthumbs — All rights reserved.",
     "form.consent": "I agree to the processing of my personal data to handle my enquiry, per the <a href=\"#\" onclick=\"openLegal('privacy');return false;\">Privacy Policy</a>. *",
     "form.consentalert": "Please agree to the processing of your personal data.",
     "legal.privacy": "Privacy Policy",
@@ -1338,7 +1338,7 @@ function renderThumbs(animate = true) {
     const item = document.createElement('div');
     item.className = 'thumb-item';
     item.innerHTML = `
-      <img src="${src}" alt="YouTube thumbnail design by FLYX.VISUALS" loading="lazy">
+      <img src="${src}" alt="YouTube thumbnail design by adamthumbs" loading="lazy">
       <div class="thumb-overlay"></div>
       <div class="thumb-overlay-zoom">🔍</div>`;
     item.addEventListener('click', () => openLightboxImg(src));
@@ -1360,7 +1360,7 @@ function renderThumbs(animate = true) {
 function openLightboxImg(src) {
   const lb = document.getElementById('lightbox');
   const inner = document.getElementById('lightboxInner');
-  inner.innerHTML = `<img src="${src}" alt="YouTube thumbnail design by FLYX.VISUALS — enlarged view" style="width:100%;max-width:100%;max-height:85vh;height:auto;border-radius:12px;object-fit:contain;">`;
+  inner.innerHTML = `<img src="${src}" alt="YouTube thumbnail design by adamthumbs — enlarged view" style="width:100%;max-width:100%;max-height:85vh;height:auto;border-radius:12px;object-fit:contain;">`;
   lb.classList.add('active');
   document.body.style.overflow = 'hidden';
 }
@@ -1414,7 +1414,7 @@ function toggleFaq(btn) {
 /* ============================================
    FORM SUBMIT (Web3Forms — free, with autoresponder)
    ============================================ */
-// Web3Forms Access Key — get yours free at https://web3forms.com (sent to gfx.flyx@gmail.com)
+// Web3Forms Access Key — get yours free at https://web3forms.com (sent to flyx.visuals@gmail.com)
 const WEB3FORMS_KEY = "511860f6-0d13-4d6f-b790-6d9a2d5dd614";
 
 async function submitForm() {
@@ -1452,13 +1452,13 @@ Here's a recap of what you sent:
 • Project details: ${details}
 
 Talk soon,
-FLYX.VISUALS
-gfx.flyx@gmail.com · Instagram @flyx.visuals`;
+adamthumbs
+flyx.visuals@gmail.com · Instagram @adamthumbs`;
 
   const payload = {
     access_key: WEB3FORMS_KEY,
     subject: `Call booking from ${name}${platform ? ' — ' + platform : ''}`,
-    from_name: "FLYX.VISUALS Website",
+    from_name: "adamthumbs Website",
     // booking details for YOU
     name: name,
     email: email,
@@ -1469,8 +1469,8 @@ gfx.flyx@gmail.com · Instagram @flyx.visuals`;
     project_details: details,
     // Autoresponder — sends a thank-you + recap to the CUSTOMER
     autoresponse: {
-      from_name: "FLYX.VISUALS",
-      subject: "Thanks for booking a call — FLYX.VISUALS",
+      from_name: "adamthumbs",
+      subject: "Thanks for booking a call — adamthumbs",
       message: autoMsgEN
     }
   };
@@ -1481,7 +1481,7 @@ gfx.flyx@gmail.com · Instagram @flyx.visuals`;
     const body = encodeURIComponent(
       `Name: ${name}\nEmail: ${email}\nChannel: ${channel}\nCall platform: ${platform}\nNiche: ${niche}\nDeadline: ${deadline}\n\nProject Details:\n${details}`
     );
-    window.location.href = `mailto:gfx.flyx@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:flyx.visuals@gmail.com?subject=${subject}&body=${body}`;
     showFormSuccess(email);
     return;
   }
@@ -1498,11 +1498,11 @@ gfx.flyx@gmail.com · Instagram @flyx.visuals`;
     if (res.ok && data.success) {
       showFormSuccess(email);
     } else {
-      alert((data && data.message) || 'Something went wrong. Please email gfx.flyx@gmail.com directly.');
+      alert((data && data.message) || 'Something went wrong. Please email flyx.visuals@gmail.com directly.');
       if (btn) { btn.disabled = false; btn.style.opacity = '1'; btn.innerHTML = '<span>✦</span> <span data-i18n="form.submit">' + t('form.submit') + '</span>'; }
     }
   } catch (err) {
-    alert('Network error. Please email gfx.flyx@gmail.com directly.');
+    alert('Network error. Please email flyx.visuals@gmail.com directly.');
     if (btn) { btn.disabled = false; btn.style.opacity = '1'; btn.innerHTML = '<span>✦</span> <span data-i18n="form.submit">' + t('form.submit') + '</span>'; }
   }
 }
@@ -1667,7 +1667,7 @@ const LEGAL = {
     <p class="legal-updated">Last updated: 2025</p>
     <p>This policy explains how I handle the personal data you provide through the contact form on flyxvisuals.com.</p>
     <h3>Who processes your data (controller)</h3>
-    <p>FLYX.VISUALS – Adam Pospíšil<br>Contact: gfx.flyx@gmail.com</p>
+    <p>adamthumbs – Adam Pospíšil<br>Contact: flyx.visuals@gmail.com</p>
     <h3>What data I process</h3>
     <ul>
       <li>Name</li>
@@ -1682,13 +1682,13 @@ const LEGAL = {
     <h3>Retention</h3>
     <p>I keep your data for as long as needed to handle your enquiry, or for the duration of our collaboration, and then delete it.</p>
     <h3>Your rights</h3>
-    <p>You have the right to access, rectify, erase, restrict, and port your data, and to object. You can withdraw consent anytime at gfx.flyx@gmail.com. You also have the right to lodge a complaint with your data protection authority.</p>
+    <p>You have the right to access, rectify, erase, restrict, and port your data, and to object. You can withdraw consent anytime at flyx.visuals@gmail.com. You also have the right to lodge a complaint with your data protection authority.</p>
   `,
   terms: `
     <h2>Terms &amp; Conditions</h2>
     <p class="legal-updated">Last updated: 2025</p>
     <h3>Introduction</h3>
-    <p>These terms govern the provision of design services (YouTube thumbnail design) under the FLYX.VISUALS brand. This website serves as a portfolio and a way to get in touch.</p>
+    <p>These terms govern the provision of design services (YouTube thumbnail design) under the adamthumbs brand. This website serves as a portfolio and a way to get in touch.</p>
     <h3>Ordering and process</h3>
     <p>You submit an enquiry via the contact form. The specific scope, price and timeline are agreed individually before work begins. A binding order arises upon mutual agreement of the brief.</p>
     <h3>Payment</h3>
@@ -1702,7 +1702,7 @@ const LEGAL = {
     <h3>Liability</h3>
     <p>Designs are created with the utmost care, but specific view counts or click-through rates cannot be guaranteed — these depend on many factors outside the design (content, algorithm, etc.).</p>
     <h3>Contact</h3>
-    <p>gfx.flyx@gmail.com</p>
+    <p>flyx.visuals@gmail.com</p>
   `,
   cookies: `
     <h2>Cookie Policy</h2>
